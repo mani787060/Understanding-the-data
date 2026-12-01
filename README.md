@@ -237,14 +237,6 @@ Possible extensions to this project include:
 
 *These are potential extensions, not claims about functionality already implemented in the current notebook.*
 
-## Author
-
-**Mani Ratan**
-
-- GitHub: [@mani787060](https://github.com/mani787060)
-- Kaggle: [mani787060](https://www.kaggle.com/mani787060)
-- LinkedIn: [Mani Ratan](https://www.linkedin.com/in/mani-ratan-159963289/)
-
 ---
 
 If you find this project useful for learning Data Science and Exploratory Data Analysis, feel free to ⭐ the repository.
