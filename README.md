@@ -248,5 +248,3 @@ Possible extensions to this project include:
 ---
 
 If you find this project useful for learning Data Science and Exploratory Data Analysis, feel free to ⭐ the repository.
-
-**Repository:** https://github.com/mani787060/Understanding-the-data
